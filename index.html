@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nursing &amp; Elderly Care MCQ Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Nursing &amp; Elderly Care MCQ Practice</h1>
+    <p>Presented by Shahid Khan</p>
+  </header>
+  <main>
+    <div class="controls">
+      <label>Module <select id="module"></select></label>
+      <label>Question <input id="jump" type="number" min="1"></label>
+    </div>
+    <div class="status"><span id="position"></span><span id="score"></span></div>
+    <progress id="progress"></progress>
+
+    <section aria-labelledby="question">
+      <p id="topic"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <div id="options"></div>
+      <p id="feedback" role="status"></p>
+      <dl id="explanation" hidden>
+        <dt>Correct answer</dt><dd id="answer"></dd>
+        <dt>Core principle</dt><dd id="principle"></dd>
+        <dt>Why this option is correct</dt><dd id="why"></dd>
+        <dt>Key exam takeaway</dt><dd id="takeaway"></dd>
+      </dl>
+    </section>
+
+    <nav>
+      <button id="prev">Previous</button>
+      <button id="reset">Reset module</button>
+      <button id="next">Next</button>
+    </nav>
+    <footer>Study aid only. Follow your local protocols and scope of practice. Content © 2026 Shahid Khan.</footer>
+  </main>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
